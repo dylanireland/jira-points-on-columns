@@ -1,4 +1,4 @@
-# Jira Column Story Points
+# Jira Points on Columns
 
 Chrome extension that displays total story points in each column header on Jira Cloud boards.
 
